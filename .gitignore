@@ -1,0 +1,20 @@
+# Private data: never commit these.
+# .env holds the API key; data/ holds dialogs, the API key from the settings window and the cookie secret;
+# system_header.txt and docs/*.txt are the owner's own prompt and regulations.
+.env
+system_header.txt
+docs/*.txt
+data/
+
+# Local environments and editors
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.zcode/
+
+# OS noise
+Thumbs.db
+.DS_Store

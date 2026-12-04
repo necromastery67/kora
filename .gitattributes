@@ -1,0 +1,6 @@
+text=auto
+# The Windows launcher must keep CRLF line endings, also in a ZIP download.
+*.bat -text
+*.sh text eol=lf
+*.woff2 binary
+*.png binary
